@@ -1,5 +1,6 @@
-## Biophysics & Computational Biology | Biomedical AI
-Scientific programming and data-driven approaches for precision health. Developing computational methods for biomedical research, combining programming, data analysis, and biological knowledge.
+## Biomedical AI | Computational Medicine | Precision Health
+
+Developing AI-driven and computational methods for biomedical research and precision health. Combining machine learning, scientific programming, advanced data analysis and molecular biology to extract meaningful insights from complex biomedical data, with applications in cancer research, Raman spectroscopy and microfluidic technologies.
 
 ---
 
@@ -10,7 +11,6 @@ Scientific programming and data-driven approaches for precision health. Developi
 - Linux
 - Jupyter Notebooks
 - COMSOL Multiphysics
-
 
 ---
 
@@ -25,8 +25,6 @@ Scientific programming and data-driven approaches for precision health. Developi
 - Technical development
 - Data preprocessing and data analysis
 - Statistics
-- Python / Kaggle competitions
-- MATLAB / Signal Processing / Deep Learning
 - AWS / Cloud Computing / AI
 
 ---
