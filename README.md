@@ -21,12 +21,17 @@ Scientific programming and data-driven approaches for precision health. Developi
 ---
 
 ## Research Interests
-- Biomedical data science
-- Raman spectroscopy and optical label-free readout techniques
-- Machine learning
-- Computational biology
-- Precision health technologies
-
+Machine Learning and Deep Learning
+Computational Oncology
+Computational Chemistry
+Raman Spectroscopy and Chemometrics
+Microfluidics and Biomedical Diagnostics
+Multimodal Biomedical Data Analysis
+Precision health technologies
+Technical development
+Python / Kaggle competitions
+MATLAB / Signal Processing / Deep Learning
+AWS / Cloud Computing / AI
 ---
 
 ## Background
