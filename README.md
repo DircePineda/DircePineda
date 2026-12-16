@@ -17,7 +17,6 @@ Developing AI-driven and computational methods for biomedical research and preci
 
 ## Research Interests
 - Machine Learning and Deep Learning
-- Computational Oncology
 - Computational Chemistry
 - Raman Spectroscopy and Chemometrics
 - Microfluidics and Biomedical Diagnostics
